@@ -1,4 +1,4 @@
-Welcome to the BattleShip2016 wiki!
+# Welcome to the BattleShip2016 wiki!
 
 Image of the Battle Ship Game
 ![battle ship](http://happywithgame.com/wp-content/uploads/2015/01/free-battleship-game.jpg)
@@ -12,3 +12,10 @@ This game is about two nations fighting for a strategic island with ships. Each 
 
 ## Game screens and flow
 ![](https://raw.githubusercontent.com/wiki/SolarZephyr/BS/Game_flow.PNG)
+
+![](https://i.ytimg.com/vi/Hs5mtJpErCQ/hqdefault.jpg)
+
+![](https://ubistatic9-a.akamaihd.net/ubicomstatic/en-GB/global/media/Battleship-ubicom-SS-01-main_menu-THUMB-712x712_Desktop_259509.jpg)
+
+![](http://www.icxm.net/team/uploads/Lego-Games/Battleship-ubicom-SS-03-clash_at_sea_259495.jpg)
+

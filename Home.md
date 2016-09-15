@@ -38,3 +38,17 @@ A player choose the coordinate to strike, if the coordinate doesn't have enemy s
 it will be a miss and tagged with white label so that the coordinate cannot be striked again. 
 When enemy's ship is hit, player will see which ship is hit and scored. 
 A successful hit will be tagged with red label. When all the enemy ship is destroyed, a score board, replay of last hit and a victory sign and music will be shown.
+
+##Assets
+Assets that are needed includes :
+-images
+-sounds
+-musics
+-database
+-programming code
+-motion
+-animation
+-designs 
+-credits
+-UI
+-Platform 

@@ -12,6 +12,7 @@ This game is about two nations fighting for a strategic island with ships. Each 
 
 ## Game screens and flow
 ![](https://raw.githubusercontent.com/wiki/SolarZephyr/BS/Game_flow.PNG)
+
 Once the program is started, it will first load the intro page. Next, it will the navigate into the main menu page. One the menu, players have a choice to navigate to other game functions using the shortcut keys (from the flow diagram).
 
 ### Intro 

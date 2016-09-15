@@ -29,3 +29,12 @@ Once the program is started, it will first load the intro page. Next, it will th
 ### Closing Credit
 ![](https://i.ytimg.com/vi/-R6-4kNAGnc/hqdefault.jpg)
 
+## Gameplay
+In BattleShip 2016, player takes on a nation and take control of 5 different ships.
+This is a turn-based strategic game, meaning that after a player's move it's switched to
+the another player to move. Player cannot see each other's side as they have to guess a coordinate to strike.
+(Player can see ally sea territory and the enemy sea territory will be covered by fog-of-war.) 
+A player choose the coordinate to strike, if the coordinate doesn't have enemy ship, 
+it will be a miss and tagged with white label so that the coordinate cannot be striked again. 
+When enemy's ship is hit, player will see which ship is hit and scored. 
+A successful hit will be tagged with red label. When all the enemy ship is destroyed, a score board, replay of last hit and a victory sign and music will be shown.

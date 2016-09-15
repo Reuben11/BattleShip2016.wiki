@@ -28,8 +28,28 @@ Once the program is started, it will first load the intro page. Next, it will th
 
 ### Closing Credit
 ![](https://i.ytimg.com/vi/-R6-4kNAGnc/hqdefault.jpg)
+##User Interface
 
-## Gameplay
+###Main Menu
+In the main menu, there is also a sea blue backgroup image and a header on the top right coner of the main menu.
+There is 4 link buttons that are Play, User profile, rewards and 
+Credit.Each of the button links the user to different page. 
+
+###Game Play Page
+In the game play page,there will be 2 blue board in the middle of the screen. The board consist of 50 empty small
+boxes for the player to insert their ships coordinates. Above the board, there is 2 score board that show the score of the 
+2 players respectively. In between the score boards, there is a timer that calculate the duration of each game.
+At the sides of the screen, there is the status of ships of the enemy. 
+
+
+###High Score Page
+Same as the main menu this page also have a sea blue background image and a header in the top right side of the screen
+There is a table list that show the score and ranking of the players.
+
+###Closing credit page
+The closing credit page is just a very simple black color background and all the producer name in white colour font.
+
+###Gameplay
 In BattleShip 2016, player takes on a nation and take control of 5 different ships.
 This is a turn-based strategic game, meaning that after a player's move it's switched to
 the another player to move. Player cannot see each other's side as they have to guess a coordinate to strike.

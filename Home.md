@@ -3,4 +3,12 @@ Welcome to the BattleShip2016 wiki!
 Image of the Battle Ship Game
 ![battle ship](http://happywithgame.com/wp-content/uploads/2015/01/free-battleship-game.jpg)
 
-lololololhahaah
+## Team and Title Details
+Title : Battleship 2016
+Team 6 members: Ernest Soo, Reuben Koay, Jacky Ten and Brandon Bong.
+
+## Overview of the gameplay
+This game is about two nations fighting for a strategic island with ships. Each nation has have 5 different types of ships which are consist of carriers, battleships, cruiser, submarine and destroyer. The winner wins by sinking all 5 of your opponent's ship. This game works on windows and mac operation systems. The game is played with a view from the sky looking to watch all the movement of the ships. 
+
+## Game screens and flow
+![](https://raw.githubusercontent.com/wiki/SolarZephyr/BS/Game_flow.PNG)

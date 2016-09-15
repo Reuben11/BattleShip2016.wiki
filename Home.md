@@ -62,8 +62,8 @@ A successful hit will be tagged with red label. When all the enemy ship is destr
 
 ##Assets
 Assets that are needed includes :
-* images
-* sounds effect
-* musics
-* database
-* animation
+* Images
+* Sounds effect
+* Musics
+* Database
+* Animation

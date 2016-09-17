@@ -5,6 +5,7 @@ Image of the Battle Ship Game
 
 ## Team and Title Details
 Title : Battleship 2016
+
 Team 6 members: Ernest Soo, Reuben Koay, Jacky Ten and Brandon Bong.
 
 ## Overview of the gameplay

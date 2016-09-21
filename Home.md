@@ -17,7 +17,7 @@ This game is about two nations fighting for a strategic island with ships. Each 
 Once the program is started, it will first load the intro page. Next, it will the navigate into the main menu page. One the menu, players have a choice to navigate to other game functions using the shortcut keys (from the flow diagram).
 
 ### Intro 
-![](https://i.ytimg.com/vi/Hs5mtJpErCQ/hqdefault.jpg)
+![](http://1.bp.blogspot.com/-ofldJXr0MYc/T9KDAUhOB3I/AAAAAAAAHXE/F1uGAvRwB-c/s1600/BS_Mark%5BR3-A02%5DEB-1-02b.jpg)
 
 ### Main Menu
 ![](https://ubistatic9-a.akamaihd.net/ubicomstatic/en-GB/global/media/Battleship-ubicom-SS-01-main_menu-THUMB-712x712_Desktop_259509.jpg)

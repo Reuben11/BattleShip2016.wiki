@@ -21,3 +21,7 @@ To all team members: Please insert all the documentation in this wiki. Thank you
 ## Code Documentation
 After investigation of the code,most of the coding has been implemented. It is also working and be run without problem.
 It is just there several functional issues in the game that need to be fix. The list of functional issues are being listed above and might need to make some changes of the coding to fix it.  
+
+## Things need to be done after being converted
+After converting VB to C#, we need to run the program and make sure it runs correctly. If it is not, check for any miss-converted codes and correct it. There may still be bugs in codes. Thus it is important to double check after the convertion.
+

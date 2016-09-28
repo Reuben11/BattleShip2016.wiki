@@ -10,3 +10,4 @@ To all team members: Please insert all the documentation in this wiki. Thank you
 * When the game is won, there is a field required to key in the player's name in 3 letters. The issue is that there is only a displaying field available for 2 letters, omitting the first.
 * After quitting the game and starting it up again for the second time, the program no longer stores the high score from the previous gameplay. Instead, it shows a list of default values.
 * Every time the game is started, it will be unable to locate the sound effect file named "ren.wav".
+* When the game is lost, it will show a "You lose" message. The functional issue is sometimes it does not show the message when the game is lost, redirecting the player immediately to the home page.

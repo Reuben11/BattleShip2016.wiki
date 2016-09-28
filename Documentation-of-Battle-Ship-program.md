@@ -2,3 +2,11 @@
 
 To all team members: Please insert all the documentation in this wiki. Thank you
  
+
+## Functional issues of the BattleShip program
+* On the screen to select the position of various ships, the ship will NOT be positioned accurately on the area clicked by the mouse. Instead, it is randomly position on the board. It will cause an error messages such as "There is already a ship at [2,2]" (the current position).
+* Also on the same screen, the two buttons to adjust the position of the ships (be it horizontal or vertical) does not work quite well. The ship will positioned as horizontal on default, and can only be position vertically when the down key is pressed. This is a major functional error as the button should work when clicked, not with the down key as there are no instruction to this step and will confuse a lot of players.
+* Sometimes, when the play button is clicked and all ships are already placed properly on the board, there might be an error saying "Ships can't fit on the board" while removing one of the ships on the board. 
+* When the game is won, there is a field required to key in the player's name in 3 letters. The issue is that there is only a displaying field available for 2 letters, omitting the first.
+* After quitting the game and starting it up again for the second time, the program no longer stores the high score from the previous gameplay. Instead, it shows a list of default values.
+* Every time the game is started, it will be unable to locate the sound effect file named "ren.wav".

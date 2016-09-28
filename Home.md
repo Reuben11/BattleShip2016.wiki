@@ -68,3 +68,10 @@ Assets that are needed includes :
 * Musics
 * Database
 * Animation
+
+##Files and its purposes
+Bin- where the files are copied to. The class files, .jar etc. files are compiled in this folder. It also contains the binary that the java virtual machine executes.
+Lib- It is an application-specified libraries. This directory is in the load path.
+Tmp- global temporary directories for Unix and Linux. Web browsers write data periodically to the tmp directory. It is a persistent file.
+Resources- non-executable data file used by applications. Stores images, audio and video files.
+Src- stores source code for an application. Saves in text file format and can be viewed in a text editor.

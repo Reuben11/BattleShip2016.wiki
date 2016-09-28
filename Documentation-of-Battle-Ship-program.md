@@ -27,7 +27,7 @@ After converting VB to C#, we need to run the program and make sure it runs corr
 
 ##Codes that need to fixed
 
-### FROM DeplymentController.vb
+FROM DeplymentController.vb
 
         If HumanPlayer.ReadyToDeploy Then
             SwinGame.DrawBitmap(GameImage("PlayButton"), PLAY_BUTTON_LEFT, TOP_BUTTONS_TOP)

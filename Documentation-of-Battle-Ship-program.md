@@ -11,3 +11,9 @@ To all team members: Please insert all the documentation in this wiki. Thank you
 * After quitting the game and starting it up again for the second time, the program no longer stores the high score from the previous gameplay. Instead, it shows a list of default values.
 * Every time the game is started, it will be unable to locate the sound effect file named "ren.wav".
 * When the game is lost, it will show a "You lose" message. The functional issue is sometimes it does not show the message when the game is lost, redirecting the player immediately to the home page.
+
+#List of file not being used or not needed 
+*  bin
+*  tmp
+*  out.txt
+*  contributors.txt

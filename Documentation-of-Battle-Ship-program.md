@@ -53,3 +53,22 @@ FROM DeplymentController.vb
             'SwinGame.FillRectangle(Color.LightBlue, PLAY_BUTTON_LEFT, PLAY_BUTTON_TOP, PLAY_BUTTON_WIDTH, PLAY_BUTTON_HEIGHT)
             'SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTTON_LEFT + TEXT_OFFSET, PLAY_BUTTON_TOP)
         End If
+
+
+FROM UtilityFunctions.vb
+
+
+ Private Sub DrawCustomField(ByVal grid As ISeaGrid, ByVal thePlayer As Player, ByVal small As Boolean, ByVal showShips As Boolean, ByVal left As Integer, ByVal top As Integer, ByVal width As Integer, ByVal height As Integer, ByVal cellWidth As Integer, ByVal cellHeight As Integer, ByVal cellGap As Integer)
+        'SwinGame.FillRectangle(Color.Blue, left, top, width, height)
+
+        Dim rowTop As Integer
+        Dim colLeft As Integer
+
+
+
+
+Select Case grid.Item(row, col)
+                    Case TileView.Ship
+                        draw = False
+                        'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
+                    Case TileView.Miss
